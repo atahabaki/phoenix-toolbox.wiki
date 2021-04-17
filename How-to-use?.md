@@ -7,7 +7,8 @@ First of all you need `root` or `superuser` privileges to use this program. It h
 
 ### How to use HAL3/Camera2API toggler?
 
-You can use app's built-in widget for this purpose... Add widget to homescreen, and it will look similar to the below image:
+The best choice is using the built-in widget for just this purpose... Add widget to homescreen, and it will look
+kind a similar to the below image:
 
 <img src="https://github.com/atahabaki/shamrock-toolbox/blob/main/images/widget.jpg?raw=true" width="175px"/>
 
